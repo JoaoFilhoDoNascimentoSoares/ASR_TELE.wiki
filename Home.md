@@ -1,0 +1,1 @@
+![linux](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.techtudo.com.br%2Fnoticias%2F2017%2F09%2Fcomputador-linux-veja-vantagens-e-desvantagens-antes-de-comprar.ghtml&psig=AOvVaw2tGcgxelSmcoQT2uDDP7y_&ust=1692318817984000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCNijmoO54oADFQAAAAAdAAAAABAD)Welcome to the ASR_TELE wiki!
